@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subodh Kumar — Software Engineer &amp; Full Stack Developer</title>
+<meta name="description" content="Portfolio of Subodh Kumar, a Computer Science graduate, Software Engineer and Full Stack Developer from Bihar, India, specializing in Java, JavaScript, React, Node.js, and SQL.">
+<meta name="keywords" content="Subodh Kumar, Software Engineer, Full Stack Developer, Java Developer, JavaScript, React.js, Node.js, SQL, Portfolio, GECK">
+<meta name="author" content="Subodh Kumar">
+
+<!-- Open Graph / Social Media -->
+<meta property="og:title" content="Subodh Kumar — Software Engineer &amp; Full Stack Developer">
+<meta property="og:description" content="Building practical software that solves real-world problems. Computer Science graduate with hands-on experience in Java, JavaScript, React, Node.js, and SQL.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/profile.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/src/styles.css">
+
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"><span id="cursorLabel"></span></div>
+
+<div class="grain"></div>
+
+<!-- NAVBAR -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="logo-dot"></span>
+      <span>SUBODH KUMAR</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#services" class="nav-link" data-section="services">Services</a>
+      <a href="#work" class="nav-link" data-section="work">Work</a>
+      <a href="#process" class="nav-link" data-section="process">Process</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="/Subodh_Kumar_Resume.pdf" download="Subodh_Kumar_Resume.pdf" class="nav-resume magnetic">
+        Resume <span>↓</span>
+      </a>
+      <a href="#contact" class="nav-cta magnetic">Let's Talk <span class="arrow">↗</span></a>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#home" class="nav-mobile-link" data-section="home">Home</a>
+    <a href="#about" class="nav-mobile-link" data-section="about">About</a>
+    <a href="#skills" class="nav-mobile-link" data-section="skills">Skills</a>
+    <a href="#services" class="nav-mobile-link" data-section="services">Services</a>
+    <a href="#work" class="nav-mobile-link" data-section="work">Work</a>
+    <a href="#process" class="nav-mobile-link" data-section="process">Process</a>
+    <a href="#contact" class="nav-mobile-link" data-section="contact">Contact</a>
+    <a href="/Subodh_Kumar_Resume.pdf" download="Subodh_Kumar_Resume.pdf" class="nav-mobile-cta">Download Resume ↓</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-wordmark" aria-hidden="true">SUBODH</div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="badge">
+          <span class="dot"></span> Available for software engineering roles
+        </div>
+        <h1 class="hero-title">
+          Software Engineer<br>
+          &amp; Full-Stack <span class="accent-text">Developer</span>
+        </h1>
+        <p class="hero-sub">I build robust backend systems, scalable web applications, and data-driven tools that solve real-world problems.</p>
+        <p class="hero-location">Based in Bihar, India — Available worldwide.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary magnetic">View My Work <span class="arrow">↗</span></a>
+          <a href="/Subodh_Kumar_Resume.pdf" download="Subodh_Kumar_Resume.pdf" class="btn btn-secondary magnetic">Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="heroVisual">
+        <div class="hero-photo-frame" id="parallaxPhoto">
+          <img src="/profile.jpg" alt="Portrait of Subodh Kumar" class="hero-photo">
+        </div>
+
+        <div class="float-card float-card--figma" id="floatFigma">
+          <div class="float-card-dot fc-red"></div>
+          <div class="float-card-dot fc-yellow"></div>
+          <div class="float-card-dot fc-green"></div>
+          <div class="float-card-bars">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="float-card float-card--code" id="floatCode">
+          <pre><code><span class="tok-kw">const</span> <span class="tok-var">engineer</span> = {
+  <span class="tok-key">name</span>: <span class="tok-str">"Subodh Kumar"</span>,
+  <span class="tok-key">builds</span>: <span class="tok-str">"systems × code"</span>
+};</code></pre>
+        </div>
+
+        <div class="float-card float-card--tag" id="floatTag">Java + Full-Stack</div>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Java &amp; Spring Boot</span><span class="msep">✦</span>
+      <span>Full-Stack Development</span><span class="msep">✦</span>
+      <span>RESTful APIs</span><span class="msep">✦</span>
+      <span>SQL &amp; PostgreSQL</span><span class="msep">✦</span>
+      <span>MongoDB Atlas</span><span class="msep">✦</span>
+      <span>Problem Solving (200+ DSA)</span><span class="msep">✦</span>
+      <span>Govt. of Bihar AI &amp; GIS Intern</span><span class="msep">✦</span>
+      <span>Java &amp; Spring Boot</span><span class="msep">✦</span>
+      <span>Full-Stack Development</span><span class="msep">✦</span>
+      <span>RESTful APIs</span><span class="msep">✦</span>
+      <span>SQL &amp; PostgreSQL</span><span class="msep">✦</span>
+      <span>MongoDB Atlas</span><span class="msep">✦</span>
+      <span>Problem Solving (200+ DSA)</span><span class="msep">✦</span>
+      <span>Govt. of Bihar AI &amp; GIS Intern</span><span class="msep">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="reveal">
+          <span class="eyebrow">About</span>
+          <h2 class="section-heading">An engineer who understands the entire system.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>I'm Subodh Kumar, a Computer Science &amp; Engineering graduate (B.Tech, 8.41 CGPA) from Government Engineering College, Kaimur (BEU Patna) focused on building dependable, high-performing software that solves real problems.</p>
+          <p>I enjoy working across the complete software cycle — from designing clean relational schemas and RESTful API boundaries to developing responsive web interfaces and optimizing SQL queries.</p>
+          <p class="about-bridge">Backend <span class="accent-text">×</span> Frontend</p>
+        </div>
+      </div>
+
+      <div class="stat-row reveal">
+        <div class="stat-item">
+          <span class="stat-title">8.41 / 10</span>
+          <span class="stat-label">B.Tech CGPA (GECK)</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-title">200+</span>
+          <span class="stat-label">DSA Problems Solved</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-title">Top 5%</span>
+          <span class="stat-label">NPTEL Elite (IIT Madras)</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-title">Govt Sector</span>
+          <span class="stat-label">AI &amp; GIS Internship</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BACKEND + FRONTEND SPLIT -->
+  <section class="split" id="splitSection">
+    <div class="split-half split-design reveal">
+      <span class="split-label">Backend &amp; Systems</span>
+      <ul class="split-list">
+        <li>Java &amp; Spring Boot</li>
+        <li>RESTful API Architecture</li>
+        <li>JDBC &amp; Secure Persistence</li>
+        <li>OOP Design Principles</li>
+        <li>Data Structures &amp; Algorithms</li>
+      </ul>
+    </div>
+    <div class="split-center">
+      <p>From database schema<br>to deployed system.</p>
+    </div>
+    <div class="split-half split-dev reveal">
+      <span class="split-label">Frontend &amp; Databases</span>
+      <ul class="split-list">
+        <li>React.js Interfaces</li>
+        <li>Responsive Web Layouts</li>
+        <li>PostgreSQL &amp; MySQL</li>
+        <li>MongoDB Atlas Cloud</li>
+        <li>SQL Query Optimization</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-inner">
+      <span class="eyebrow reveal">Skills</span>
+      <h2 class="section-heading reveal">Tools &amp; Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-cat reveal">
+          <h3>Languages &amp; Backend</h3>
+          <div class="skill-tags">
+            <span class="tag">Java</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">JDBC</span>
+            <span class="tag">C++</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal">
+          <h3>Frontend &amp; Web</h3>
+          <div class="skill-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">Component Systems</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal">
+          <h3>Databases &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MongoDB Atlas</span>
+            <span class="tag">Git / GitHub</span>
+            <span class="tag">Postman</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Jira</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / CAPABILITIES -->
+  <section class="services" id="services">
+    <div class="section-inner">
+      <span class="eyebrow reveal">Services</span>
+      <h2 class="section-heading reveal">What I Can Do</h2>
+
+      <div class="service-grid">
+        <div class="service-card reveal">
+          <span class="service-num">01</span>
+          <h3>Full-Stack Development</h3>
+          <p>Building responsive, component-driven web applications with clean client-server boundaries.</p>
+          <ul>
+            <li>React.js</li><li>Node.js</li><li>Express.js</li><li>RESTful APIs</li><li>Responsive layouts</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">02</span>
+          <h3>Backend Architecture</h3>
+          <p>Engineering robust, maintainable server architectures following pure object-oriented principles.</p>
+          <ul>
+            <li>Java</li><li>Spring Boot</li><li>JDBC</li><li>Exception handling</li><li>Clean architecture</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">03</span>
+          <h3>Database Engineering</h3>
+          <p>Designing relational schemas, document collections, and optimized queries for persistent storage.</p>
+          <ul>
+            <li>PostgreSQL</li><li>MySQL</li><li>MongoDB Atlas</li><li>SQL query tuning</li><li>PreparedStatements</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">04</span>
+          <h3>AI &amp; Data Solutions</h3>
+          <p>Transforming public sector and enterprise datasets into automated pipelines and conversational tools.</p>
+          <ul>
+            <li>Python</li><li>Groq API chatbots</li><li>Power BI</li><li>GIS integration</li><li>Data pipelines</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK -->
+  <section class="work" id="work">
+    <div class="section-inner">
+      <div class="work-head reveal">
+        <div>
+          <span class="eyebrow">Work</span>
+          <h2 class="section-heading">Selected Work</h2>
+        </div>
+        <p class="work-sub">A collection of software systems, web platforms, and data architectures I've created.</p>
+      </div>
+
+      <div class="work-grid">
+        <!-- Project 1 -->
+        <article class="project project--lg reveal" data-cursor="View" data-project-id="urban-pulse">
+          <div class="project-media" style="background:linear-gradient(135deg,#09203f,#537895);">
+            <div class="project-mock project-mock--civic">
+              <div class="mock-terminal">
+                <code>&gt; POST /api/issues/report<br>&gt; [201] Complaint Tagged &amp; Geo-located<br>&gt; Connected to MongoDB Atlas Cloud</code>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-cat">Civic Tech Platform · Full-Stack Web App</span>
+            <h3>Urban Pulse — Smart City Problem Reporting System</h3>
+            <p>A full-stack civic issue reporting platform enabling citizens to report, geo-tag, and track municipal problems in real time with an administrative triage dashboard.</p>
+            <span class="project-tools">Node.js · Express.js · MongoDB Atlas · Bootstrap · REST APIs</span>
+            <span class="project-link">View Project <span class="arrow">↗</span></span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project project--sm reveal" data-cursor="View" data-project-id="student-management">
+          <div class="project-media" style="background:linear-gradient(135deg,#141e30,#243b55);">
+            <div class="project-mock project-mock--sms">
+              <div class="mock-terminal" style="color:#fbbf24;">
+                <code>StudentDAO.java<br>Connection con = DB.getCon();<br>PreparedStatement ps = con.prepare();<br>Query OK, 1 row affected.</code>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-cat">Desktop CRUD Application · Java &amp; Database</span>
+            <h3>Student Management System</h3>
+            <p>A modular desktop application built on pure OOP principles and secure JDBC connectivity with defensive transaction handling.</p>
+            <span class="project-tools">Java · JDBC · MySQL · OOP Architecture</span>
+            <span class="project-link">View Project <span class="arrow">↗</span></span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project project--lg reveal" data-cursor="View" data-project-id="weather-generator">
+          <div class="project-media" style="background:linear-gradient(135deg,#1f4037,#99f2c8);">
+            <div class="project-mock project-mock--weather">
+              <div class="mock-terminal" style="background:rgba(0,0,0,0.7); color:#4ade80;">
+                <code>Govt. of Bihar - Planning &amp; Development Dept<br>&gt; Processing Meteorological CSV<br>&gt; Generating Bilingual Bulletin (EN/HI)... Done.</code>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-cat">Government Internship · Python, AI &amp; GIS</span>
+            <h3>Automated Weather Bulletin Generator</h3>
+            <p>Engineered during government internship at Planning &amp; Development Department, Govt. of Bihar. Processed meteorological CSV data into bilingual reports with trend analysis and GIS insights.</p>
+            <span class="project-tools">Python · PostgreSQL · Power BI · Groq API · GIS Infrastructure</span>
+            <span class="project-link">View Project <span class="arrow">↗</span></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="section-inner">
+      <span class="eyebrow reveal">Process</span>
+      <h2 class="section-heading reveal">How I Approach a Project</h2>
+
+      <div class="process-timeline">
+        <div class="process-step reveal">
+          <span class="process-num">01</span>
+          <h3>Discover</h3>
+          <p>Understand the problem, domain constraints, and functional requirements.</p>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step reveal">
+          <span class="process-num">02</span>
+          <h3>Architect</h3>
+          <p>Design database schemas, API contracts, OOP domain models, and data flows.</p>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step reveal">
+          <span class="process-num">03</span>
+          <h3>Develop</h3>
+          <p>Write clean, modular code with defensive validation and error handling.</p>
+        </div>
+        <div class="process-connector" aria-hidden="true"></div>
+        <div class="process-step reveal">
+          <span class="process-num">04</span>
+          <h3>Deploy</h3>
+          <p>Test thoroughly, tune SQL query execution paths, and deploy reliable solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW STRIP -->
+  <section class="flow-strip reveal">
+    <div class="flow-inner">
+      <span>Requirements</span><span class="flow-arrow">→</span>
+      <span>Schema Design</span><span class="flow-arrow">→</span>
+      <span>Architecture</span><span class="flow-arrow">→</span>
+      <span>API Development</span><span class="flow-arrow">→</span>
+      <span>Testing</span><span class="flow-arrow">→</span>
+      <span>Deployment</span>
+    </div>
+  </section>
+
+  <!-- FULL CTA -->
+  <section class="cta-full" id="cta">
+    <div class="cta-bg-type" aria-hidden="true">BUILD · ARCHITECT · SCALE · DEPLOY · OPTIMIZE ·</div>
+    <div class="cta-inner reveal">
+      <h2>Have an idea?<br>Let's build it.</h2>
+      <p>Whether you need a full-stack web application, backend API, or database architecture, let's create something dependable.</p>
+      <div class="cta-actions">
+        <a href="#contact" class="btn btn-primary magnetic">Start a Project <span class="arrow">↗</span></a>
+        <a href="/Subodh_Kumar_Resume.pdf" download="Subodh_Kumar_Resume.pdf" class="btn btn-secondary btn-secondary--dark magnetic">Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-inner">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Contact</span>
+          <h2 class="section-heading">Let's create<br>something great.</h2>
+          <p class="contact-copy">Have an engineering role or project in mind, or just want to say hello? I'd love to hear from you.</p>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/subodh-kumar-tech" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+            <a href="https://github.com/Subodh-Kumar-tech" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+            <a href="mailto:subodhkumar31122002@gmail.com" class="social-link">subodhkumar31122002@gmail.com</a>
+            <a href="tel:+919798878794" class="social-link">+91 9798878794</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your Name">
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+          </div>
+          <div class="form-row">
+            <label for="projectType">Role / Opportunity Type</label>
+            <select id="projectType" name="projectType">
+              <option>Full-time Software Engineering Role</option>
+              <option>Full-Stack Web Development</option>
+              <option>Backend / Java Development</option>
+              <option>Database &amp; SQL Architecture</option>
+              <option>Other Opportunity</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Describe the opportunity or project..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary magnetic full-width">Send Message <span class="arrow">↗</span></button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-grid">
+    <div>
+      <span class="footer-logo">SUBODH KUMAR</span>
+      <span class="footer-tagline">Software Engineer · Full-Stack Developer · Java &amp; JS</span>
+    </div>
+    <nav class="footer-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-status">
+      <span class="dot"></span> Available for software engineering roles
+    </div>
+  </div>
+  <div class="footer-bottom section-inner">
+    <span>© 2026 Subodh Kumar. All rights reserved.</span>
+    <span>Designed &amp; Built with clean code and modern web standards</span>
+  </div>
+</footer>
+
+<!-- INTERACTIVE MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="modal-media" id="modalMedia">
+      <span style="font-family:monospace; font-size:0.9rem; letter-spacing:0.05em;">SYSTEM ARCHITECTURE PREVIEW</span>
+    </div>
+    <div class="modal-body">
+      <span class="project-cat" id="modalCat"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <span class="modal-tools" id="modalTools"></span>
+      <p class="modal-notes" id="modalNotes"></p>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
