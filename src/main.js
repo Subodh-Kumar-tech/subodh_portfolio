@@ -161,6 +161,24 @@
 
   /* ---------- Interactive Project Modal ---------- */
   const projectDetails = {
+    "marketsphere": {
+      title: "MarketSphere — Multi-Vendor E-Commerce Marketplace",
+      cat: "Multi-Vendor E-Commerce · Java & Full-Stack",
+      desc: "Developed a full-stack multi-vendor marketplace where vendors manage their own stores and products, translating business rules (vendor approval, role-based access) into backend workflows.",
+      tools: "Java · Spring Boot · Spring Security · JWT · Hibernate · Spring Data JPA · MySQL · React.js · Maven · Postman",
+      notes: "Implemented JWT authentication and RBAC for Admin, Vendor, and Customer roles; designed Controller-Service-Repository RESTful APIs with Hibernate/JPA entity relationships, MySQL pagination/sorting, React.js integration, and Postman verification.",
+      github: "https://github.com/Subodh-Kumar-tech",
+      demo: null
+    },
+    "wallet-ledger": {
+      title: "High-Performance Fintech Digital Wallet Ledger System",
+      cat: "Fintech Backend · Java 17 & Concurrency",
+      desc: "Engineered a thread-safe wallet ledger API using Java concurrency utilities and BigDecimal for secure fund transfers and atomic balance updates without precision loss.",
+      tools: "Java 17 · Spring Boot · Spring Data JPA · PostgreSQL · Spring Security (JWT) · JUnit 5 · Mockito",
+      notes: "Enforced strict transaction boundaries with @Transactional and row-level locking to handle rollbacks and prevent race conditions under concurrent requests; designed normalized User-to-Wallet PostgreSQL schemas and wrote unit/integration tests with JUnit 5 & Mockito.",
+      github: "https://github.com/Subodh-Kumar-tech",
+      demo: null
+    },
     "urban-pulse": {
       title: "Urban Pulse — Smart City Problem Reporting System",
       cat: "Civic Tech Platform · Full-Stack Web App",
@@ -180,11 +198,11 @@
       demo: null
     },
     "weather-generator": {
-      title: "Automated Weather Bulletin Generator",
-      cat: "Public Sector Analytics · Python & GIS",
-      desc: "Engineered during government internship at Planning & Development Department, Govt. of Bihar. Processed meteorological CSV data into bilingual (English & Hindi) reports with trend analysis and GIS-based insights.",
-      tools: "Python · SQL / PostgreSQL · Power BI · Groq API · GIS Weather Systems",
-      notes: "Integrated with state data infrastructure (AWS/ARG and HPC), evaluating AI chatbot architectures (GenBI, Crime Report Bot) and rapid prototyping with the Groq API.",
+      title: "Govt. Analytics, Groq AI & Bilingual Report Utility",
+      cat: "Government Internship · Python, SQL & Groq API",
+      desc: "Engineered during the DSTTE internship at Planning & Development Dept., Govt. of Bihar (Dec 2025 – Jan 2026). Cleaned, transformed, and analyzed large-scale government datasets using SQL and PostgreSQL for state monitoring systems.",
+      tools: "Python · SQL · PostgreSQL · Groq API · Third-Party API Integration",
+      notes: "Built backend chatbot integration prototypes using the Groq API (payload handling) and developed a Python utility converting structured CSV reports into bilingual (English and Hindi) analytics sheets with cross-functional government stakeholders.",
       github: "https://github.com/Subodh-Kumar-tech",
       demo: null
     }
